@@ -1,4 +1,5 @@
-<img width="1331" height="981" alt="image" src="https://github.com/user-attachments/assets/08c87d29-9533-45fe-8c8c-19a100932525" />
+
+<img width="1357" height="910" alt="image" src="https://github.com/user-attachments/assets/6c00b137-9bb5-4625-ab71-d2958414b9f6" />
 
 
 # React + TypeScript + Vite
